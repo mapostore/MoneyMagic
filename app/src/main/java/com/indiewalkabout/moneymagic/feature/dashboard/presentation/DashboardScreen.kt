@@ -1,5 +1,8 @@
 package com.indiewalkabout.moneymagic.feature.dashboard.presentation
 
+import com.indiewalkabout.moneymagic.feature.dashboard.model.CategorySpend
+import com.indiewalkabout.moneymagic.feature.dashboard.presentation.state.DashboardUiState
+
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize

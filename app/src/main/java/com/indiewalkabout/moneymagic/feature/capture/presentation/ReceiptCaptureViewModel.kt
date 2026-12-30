@@ -12,6 +12,10 @@ import com.indiewalkabout.moneymagic.feature.capture.domain.repository.ReceiptTe
 import com.indiewalkabout.moneymagic.feature.capture.domain.usecase.ClassifyReceiptDocumentUseCase
 import com.indiewalkabout.moneymagic.feature.capture.domain.usecase.ParseBillInvoiceTextUseCase
 import com.indiewalkabout.moneymagic.feature.capture.domain.usecase.ParseReceiptTextUseCase
+import com.indiewalkabout.moneymagic.feature.capture.model.ReceiptCaptureError
+import com.indiewalkabout.moneymagic.feature.capture.model.ReceiptScanDiagnostics
+import com.indiewalkabout.moneymagic.feature.capture.model.ReceiptScanSource
+import com.indiewalkabout.moneymagic.feature.capture.presentation.state.ReceiptCaptureUiState
 import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
 import kotlinx.coroutines.CancellationException
@@ -20,21 +24,6 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-
-data class ReceiptCaptureUiState(
-    val isScanning: Boolean = false,
-    val draft: ReceiptDraft? = null,
-    val rawText: String = "",
-    val ocrResult: ReceiptOcrResult? = null,
-    val documentType: ReceiptDocumentType = ReceiptDocumentType.Unknown,
-    val diagnostics: ReceiptScanDiagnostics? = null,
-    val errorMessage: ReceiptCaptureError? = null,
-)
-
-enum class ReceiptCaptureError {
-    ScanFailed,
-    NoTextFound,
-}
 
 @HiltViewModel
 class ReceiptCaptureViewModel : ViewModel {

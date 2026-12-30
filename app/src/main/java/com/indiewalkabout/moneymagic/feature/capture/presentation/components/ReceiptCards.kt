@@ -1,5 +1,8 @@
 package com.indiewalkabout.moneymagic.feature.capture.presentation.components
 
+import com.indiewalkabout.moneymagic.feature.capture.model.ReceiptScanDiagnostics
+import com.indiewalkabout.moneymagic.feature.capture.model.ReceiptScanSource
+
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
@@ -22,8 +25,6 @@ import com.indiewalkabout.moneymagic.feature.capture.domain.model.ReceiptCandida
 import com.indiewalkabout.moneymagic.feature.capture.domain.model.ReceiptDocumentType
 import com.indiewalkabout.moneymagic.feature.capture.domain.model.ReceiptDraft
 import com.indiewalkabout.moneymagic.feature.capture.domain.model.ReceiptFieldConfidence
-import com.indiewalkabout.moneymagic.feature.capture.presentation.ReceiptScanDiagnostics
-import com.indiewalkabout.moneymagic.feature.capture.presentation.ReceiptScanSource
 
 @Composable
 fun ReceiptScanDiagnosticsCard(

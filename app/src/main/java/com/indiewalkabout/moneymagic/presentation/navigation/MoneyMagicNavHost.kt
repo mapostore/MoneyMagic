@@ -21,7 +21,7 @@ import com.indiewalkabout.moneymagic.feature.budgets.presentation.BudgetsScreen
 import com.indiewalkabout.moneymagic.feature.capture.presentation.ReceiptCaptureScreen
 import com.indiewalkabout.moneymagic.feature.dashboard.presentation.DashboardScreen
 import com.indiewalkabout.moneymagic.feature.expenses.presentation.AddExpenseScreen
-import com.indiewalkabout.moneymagic.feature.expenses.presentation.ExpenseDraftInput
+import com.indiewalkabout.moneymagic.feature.expenses.model.ExpenseDraftInput
 import com.indiewalkabout.moneymagic.feature.expenses.presentation.ExpenseDetailScreen
 import com.indiewalkabout.moneymagic.feature.expenses.presentation.ExpensesScreen
 import com.indiewalkabout.moneymagic.feature.settings.presentation.CategoryManagementScreen

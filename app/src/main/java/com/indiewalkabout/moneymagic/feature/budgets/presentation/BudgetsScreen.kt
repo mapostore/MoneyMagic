@@ -1,5 +1,8 @@
 package com.indiewalkabout.moneymagic.feature.budgets.presentation
 
+import com.indiewalkabout.moneymagic.feature.budgets.model.BudgetError
+import com.indiewalkabout.moneymagic.feature.budgets.presentation.state.BudgetsUiState
+
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize

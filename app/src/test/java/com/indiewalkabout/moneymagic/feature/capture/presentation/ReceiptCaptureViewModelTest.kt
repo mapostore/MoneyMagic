@@ -1,5 +1,8 @@
 package com.indiewalkabout.moneymagic.feature.capture.presentation
 
+import com.indiewalkabout.moneymagic.feature.capture.model.ReceiptCaptureError
+import com.indiewalkabout.moneymagic.feature.capture.model.ReceiptScanSource
+
 import android.graphics.Bitmap
 import android.net.Uri
 import com.indiewalkabout.moneymagic.feature.capture.domain.model.ReceiptCandidateField

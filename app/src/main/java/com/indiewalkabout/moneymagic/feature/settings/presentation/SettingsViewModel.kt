@@ -10,6 +10,7 @@ import com.indiewalkabout.moneymagic.feature.expenses.domain.repository.Category
 import com.indiewalkabout.moneymagic.feature.expenses.domain.repository.ExpenseRepository
 import com.indiewalkabout.moneymagic.feature.expenses.domain.repository.PaymentMethodRepository
 import com.indiewalkabout.moneymagic.feature.settings.domain.usecase.ExportExpensesXlsxUseCase
+import com.indiewalkabout.moneymagic.feature.settings.presentation.state.SettingsUiState
 import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
 import kotlinx.coroutines.CancellationException
@@ -21,24 +22,6 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-
-data class SettingsUiState(
-    val categories: List<Category> = emptyList(),
-    val paymentMethods: List<PaymentMethod> = emptyList(),
-    val expenses: List<Expense> = emptyList(),
-    val categoryName: String = "",
-    val editingCategoryId: Long? = null,
-    val paymentMethodName: String = "",
-    val paymentMethodType: PaymentMethodType = PaymentMethodType.Card,
-    val editingPaymentMethodId: Long? = null,
-    val showDeleteAllConfirmation: Boolean = false,
-    val deleteAllConfirmationText: String = "",
-    val isDeletingAllExpenses: Boolean = false,
-    val deleteAllExpensesFailed: Boolean = false,
-) {
-    val canDeleteAllExpenses: Boolean
-        get() = deleteAllConfirmationText.trim() == "yes" && !isDeletingAllExpenses
-}
 
 @HiltViewModel
 class SettingsViewModel @Inject constructor(

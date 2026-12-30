@@ -11,6 +11,8 @@ import com.indiewalkabout.moneymagic.feature.expenses.domain.model.Category
 import com.indiewalkabout.moneymagic.feature.expenses.domain.repository.CategoryRepository
 import com.indiewalkabout.moneymagic.feature.expenses.domain.repository.ExpenseRepository
 import com.indiewalkabout.moneymagic.feature.budgets.domain.usecase.CalculateBudgetProgressUseCase
+import com.indiewalkabout.moneymagic.feature.budgets.model.BudgetError
+import com.indiewalkabout.moneymagic.feature.budgets.presentation.state.BudgetsUiState
 import com.indiewalkabout.moneymagic.presentation.common.calculateCurrentBudgetProgress
 import dagger.hilt.android.lifecycle.HiltViewModel
 import java.math.BigDecimal
@@ -24,23 +26,6 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-
-data class BudgetsUiState(
-    val name: String = "",
-    val amount: String = "",
-    val thresholdPercent: String = "80",
-    val selectedCategoryId: Long? = null,
-    val categories: List<Category> = emptyList(),
-    val budgetProgress: List<BudgetProgress> = emptyList(),
-    val canSave: Boolean = false,
-    val errorMessage: BudgetError? = null,
-    val isSaving: Boolean = false,
-)
-
-enum class BudgetError {
-    InvalidForm,
-    SaveFailed,
-}
 
 @HiltViewModel
 class BudgetsViewModel @Inject constructor(

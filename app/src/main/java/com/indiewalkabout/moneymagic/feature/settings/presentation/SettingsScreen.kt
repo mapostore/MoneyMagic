@@ -1,5 +1,7 @@
 package com.indiewalkabout.moneymagic.feature.settings.presentation
 
+import com.indiewalkabout.moneymagic.feature.settings.presentation.state.SettingsUiState
+
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent

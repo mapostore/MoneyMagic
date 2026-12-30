@@ -1,5 +1,7 @@
 package com.indiewalkabout.moneymagic.feature.dashboard.presentation.components
 
+import com.indiewalkabout.moneymagic.feature.dashboard.model.CategorySpend
+
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -16,7 +18,6 @@ import com.indiewalkabout.moneymagic.R
 import com.indiewalkabout.moneymagic.feature.budgets.domain.model.Budget
 import com.indiewalkabout.moneymagic.feature.budgets.domain.model.BudgetPeriod
 import com.indiewalkabout.moneymagic.feature.budgets.domain.model.BudgetProgress
-import com.indiewalkabout.moneymagic.feature.dashboard.presentation.CategorySpend
 import com.indiewalkabout.moneymagic.feature.expenses.domain.model.Category
 import com.indiewalkabout.moneymagic.feature.expenses.domain.model.Expense
 import java.time.Instant

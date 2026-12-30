@@ -10,6 +10,9 @@ import com.indiewalkabout.moneymagic.feature.expenses.domain.repository.ExpenseR
 import com.indiewalkabout.moneymagic.feature.expenses.domain.repository.PaymentMethodRepository
 import com.indiewalkabout.moneymagic.feature.expenses.domain.usecase.ExpenseValidationError
 import com.indiewalkabout.moneymagic.feature.expenses.domain.usecase.ValidateExpenseUseCase
+import com.indiewalkabout.moneymagic.feature.expenses.model.AddExpenseError
+import com.indiewalkabout.moneymagic.feature.expenses.model.ExpenseDraftInput
+import com.indiewalkabout.moneymagic.feature.expenses.presentation.state.AddExpenseUiState
 import dagger.hilt.android.lifecycle.HiltViewModel
 import java.time.Clock
 import java.time.Instant
@@ -24,42 +27,6 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-
-data class AddExpenseUiState(
-    val name: String = "",
-    val amount: String = "",
-    val categoryId: Long? = null,
-    val paymentMethodId: Long? = null,
-    val date: String = "",
-    val time: String = "",
-    val merchant: String = "",
-    val description: String = "",
-    val notes: String = "",
-    val categories: List<Category> = emptyList(),
-    val paymentMethods: List<PaymentMethod> = emptyList(),
-    val canSave: Boolean = false,
-    val errorMessage: AddExpenseError? = null,
-    val isSaving: Boolean = false,
-    val isSaved: Boolean = false,
-)
-
-data class ExpenseDraftInput(
-    val name: String? = null,
-    val amount: String? = null,
-    val date: String? = null,
-    val merchant: String? = null,
-    val description: String? = null,
-    val notes: String? = null,
-)
-
-enum class AddExpenseError {
-    EnterAmount,
-    AmountMustBePositive,
-    MissingCategory,
-    InvalidAmount,
-    InvalidDateTime,
-    SaveFailed,
-}
 
 @HiltViewModel
 class AddExpenseViewModel @Inject constructor(

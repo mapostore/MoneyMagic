@@ -10,6 +10,8 @@ import com.indiewalkabout.moneymagic.feature.expenses.domain.model.Category
 import com.indiewalkabout.moneymagic.feature.expenses.domain.model.Expense
 import com.indiewalkabout.moneymagic.feature.expenses.domain.repository.CategoryRepository
 import com.indiewalkabout.moneymagic.feature.expenses.domain.repository.ExpenseRepository
+import com.indiewalkabout.moneymagic.feature.dashboard.model.CategorySpend
+import com.indiewalkabout.moneymagic.feature.dashboard.presentation.state.DashboardUiState
 import com.indiewalkabout.moneymagic.presentation.common.calculateCurrentBudgetProgress
 import dagger.hilt.android.lifecycle.HiltViewModel
 import java.time.Clock
@@ -18,17 +20,6 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
-
-data class DashboardUiState(
-    val recentExpenses: List<Expense> = emptyList(),
-    val budgetProgress: List<BudgetProgress> = emptyList(),
-    val topCategories: List<CategorySpend> = emptyList(),
-)
-
-data class CategorySpend(
-    val category: Category,
-    val amountMinor: Long,
-)
 
 @HiltViewModel
 class DashboardViewModel @Inject constructor(

@@ -9,6 +9,10 @@ import com.indiewalkabout.moneymagic.feature.expenses.domain.model.PaymentMethod
 import com.indiewalkabout.moneymagic.feature.expenses.domain.repository.CategoryRepository
 import com.indiewalkabout.moneymagic.feature.expenses.domain.repository.ExpenseRepository
 import com.indiewalkabout.moneymagic.feature.expenses.domain.repository.PaymentMethodRepository
+import com.indiewalkabout.moneymagic.feature.expenses.model.ExpenseListItem
+import com.indiewalkabout.moneymagic.feature.expenses.model.ExpensePeriodFilter
+import com.indiewalkabout.moneymagic.feature.expenses.model.ExpenseSortOption
+import com.indiewalkabout.moneymagic.feature.expenses.presentation.state.ExpensesUiState
 import dagger.hilt.android.lifecycle.HiltViewModel
 import java.time.Clock
 import java.time.LocalDate
@@ -22,32 +26,6 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-
-enum class ExpensePeriodFilter {
-    ALL,
-    DAY,
-    WEEK,
-    MONTH,
-    YEAR,
-}
-
-enum class ExpenseSortOption {
-    NEWEST,
-    HIGHEST_AMOUNT,
-    LOWEST_AMOUNT,
-}
-
-data class ExpensesUiState(
-    val expenses: List<ExpenseListItem> = emptyList(),
-    val selectedPeriodFilter: ExpensePeriodFilter = ExpensePeriodFilter.ALL,
-    val selectedSortOption: ExpenseSortOption = ExpenseSortOption.NEWEST,
-)
-
-data class ExpenseListItem(
-    val expense: Expense,
-    val categoryName: String,
-    val paymentMethodName: String?,
-)
 
 @HiltViewModel
 class ExpensesViewModel @Inject constructor(

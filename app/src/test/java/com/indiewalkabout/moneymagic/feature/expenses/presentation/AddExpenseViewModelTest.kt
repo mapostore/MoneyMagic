@@ -1,5 +1,7 @@
 package com.indiewalkabout.moneymagic.feature.expenses.presentation
 
+import com.indiewalkabout.moneymagic.feature.expenses.model.ExpenseDraftInput
+
 import androidx.arch.core.executor.testing.InstantTaskExecutorRule
 import com.indiewalkabout.moneymagic.feature.expenses.domain.model.Category
 import com.indiewalkabout.moneymagic.feature.expenses.domain.model.Expense

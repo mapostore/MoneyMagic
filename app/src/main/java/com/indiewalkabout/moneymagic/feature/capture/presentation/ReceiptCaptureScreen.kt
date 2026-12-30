@@ -1,5 +1,10 @@
 package com.indiewalkabout.moneymagic.feature.capture.presentation
 
+import com.indiewalkabout.moneymagic.feature.capture.model.ReceiptCaptureError
+import com.indiewalkabout.moneymagic.feature.capture.model.ReceiptScanDiagnostics
+import com.indiewalkabout.moneymagic.feature.capture.model.ReceiptScanSource
+import com.indiewalkabout.moneymagic.feature.capture.presentation.state.ReceiptCaptureUiState
+
 import android.content.Context
 import android.content.ActivityNotFoundException
 import android.content.Intent

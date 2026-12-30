@@ -1,5 +1,7 @@
 package com.indiewalkabout.moneymagic.feature.settings.presentation
 
+import com.indiewalkabout.moneymagic.feature.settings.presentation.state.SettingsUiState
+
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize

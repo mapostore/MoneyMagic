@@ -1,4 +1,4 @@
-package com.indiewalkabout.moneymagic.feature.capture.presentation
+package com.indiewalkabout.moneymagic.feature.capture.model
 
 import com.indiewalkabout.moneymagic.feature.capture.domain.model.ReceiptDocumentType
 
@@ -10,8 +10,3 @@ data class ReceiptScanDiagnostics(
     val elementCount: Int,
     val characterCount: Int,
 )
-
-enum class ReceiptScanSource {
-    Image,
-    Camera,
-}

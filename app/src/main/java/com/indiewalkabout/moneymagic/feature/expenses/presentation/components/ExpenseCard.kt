@@ -1,5 +1,7 @@
 package com.indiewalkabout.moneymagic.feature.expenses.presentation.components
 
+import com.indiewalkabout.moneymagic.feature.expenses.model.ExpenseListItem
+
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -29,7 +31,6 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.indiewalkabout.moneymagic.R
 import com.indiewalkabout.moneymagic.feature.expenses.domain.model.Expense
-import com.indiewalkabout.moneymagic.feature.expenses.presentation.ExpenseListItem
 import java.time.Instant
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
